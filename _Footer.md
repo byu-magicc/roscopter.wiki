@@ -1,2 +1,0 @@
-fsfds
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fgithub.com%2Fbyu-magicc%2Froscopter&psig=AOvVaw1WtOn7RRqkb0f3v5j1mYBf&ust=1572378221420000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCLCX8r7bv-UCFQAAAAAdAAAAABAD)
