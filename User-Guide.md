@@ -9,4 +9,4 @@ To run the rosflight SIL simulation information with the full roscopter stack, c
 
 `$ catkin_make`
 `$ source devel/setup.bash`
-`$ roslaunch roscopter copter_sil..launch`
+`$ roslaunch roscopter copter_sil.launch`
