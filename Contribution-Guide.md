@@ -1,0 +1,1 @@
+This section will describe the contribution procedure for the github repository.
