@@ -10,7 +10,7 @@
 **BG** = gyro bias {enum}  
 **BB** = barometer bias {enum}  
 **REF** = lla reference (latitude-longitude-altitude) {enum}  
-**A** = altitude {enum}
+**A** = altitude {enum} 
 **W** = angular velocity {enum}
 **NX** = number of states {enum}
 **SIZE** =  
