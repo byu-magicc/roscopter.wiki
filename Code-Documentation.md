@@ -1,8 +1,7 @@
 # Description of Variables
 ## state.h
-**T**: time {enum}
-
-**X** = for Xform access (p,q) {enum}
+* **T**: time {enum}
+* **X** = for Xform access (p,q) {enum}
 
 **P** = position {enum}  
 
