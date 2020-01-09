@@ -1,8 +1,7 @@
 # Description of Variables
 ## state.h
-* **T**: time {enum}
-* **X** = for Xform access (p,q) {enum}
-
+**T**: time {enum}  
+**X** = for Xform access (p,q) {enum}  
 **P** = position {enum}  
 **Q** = orientation {enum}  
 **V** = velocity {enum}  
@@ -19,7 +18,7 @@
 **DV** =  
 **DBA** =  
 **DBG** =  
-**NDX **=  
+**NDX** =  
 **SIZE** =  
 **EIGEN_MAKE_ALIGNED_OPERATOR_NEW** =  
 **arr** =  
