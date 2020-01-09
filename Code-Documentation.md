@@ -4,7 +4,6 @@
 * **X** = for Xform access (p,q) {enum}
 
 **P** = position {enum}  
-
 **Q** = orientation {enum} 
 
 **V** = velocity {enum}
