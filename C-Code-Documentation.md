@@ -1,5 +1,6 @@
-# Description of Variables
-## state.h
+# state.(h, cpp)
+## State class
+### Variable Descriptions
 **T**: time {enum}  
 **X** = for Xform access (p,q) {enum}  
 **P** = position {enum}  
@@ -12,13 +13,17 @@
 **A** = altitude {enum}  
 **W** = angular velocity {enum}  
 **NX** = number of states {enum}  
-**SIZE** =   
-**DX** =  
-**DP** =  
-**DV** =  
-**DBA** =  
-**DBG** =  
-**NDX** =  
-**SIZE** =  
+**SIZE** = 
+## ErrorState class
+### Variable Descriptions  
+**DX** = difference in X  
+**DP** = diff in P  
+**DV** = diff in V  
+**DBA** = diff in  
+**DBG** = diff in BG  
+**NDX** = diff in NX  
+**SIZE** =
 **EIGEN_MAKE_ALIGNED_OPERATOR_NEW** =  
 **arr** =  
+
+
