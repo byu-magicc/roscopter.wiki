@@ -1,5 +1,5 @@
 # state.(h, cpp)
-## State class
+## class State
 ### Variable Descriptions
 **T**: time {enum}  
 **X** = for Xform access (p,q) {enum}  
@@ -14,7 +14,7 @@
 **W** = angular velocity {enum}  
 **NX** = number of states {enum}  
 **SIZE** = 
-## ErrorState class
+## class ErrorState
 ### Variable Descriptions  
 **DX** = difference in X  
 **DP** = diff in P  
