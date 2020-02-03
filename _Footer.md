@@ -1,1 +1,1 @@
-[[https://github.com/byu-magicc/roscopter/blob/master/wiki_resources/rosflight_logo.png]]
+[[https://github.com/byu-magicc/roscopter/blob/master/wiki_resources/ROScopterLogo.png]]
