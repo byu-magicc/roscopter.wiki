@@ -23,11 +23,8 @@ Create a YAML file for your flight system. See the [F450.yaml](https://github.co
 
 **Creating Waypoints**
 
-Waypoints are set in reference to your initial LLA position (Latitude, Longitude, Altitude). In other words, the waypoint origin is the initial LLA position of the copter in use. The waypoint dataset is configured in a 2D array as follows:
-`[[North, East, Altitude, Heading],`
- `[North_2, East_2, Altitude_2, Heading_2],`
-  `.`
-  `..`
- `[North_n, East_n, Altitude_n, Heading_n]]`
+Waypoints are set in reference to your initial LLA position (Latitude, Longitude, Altitude). In other words, the waypoint origin is the initial LLA position of the copter in use. The dataset is configured in a 2D array, where each row defines a single waypoint as follows:
+`[North, East, Altitude, Heading]`
+
  
 ### Motion Capture Room Flight
