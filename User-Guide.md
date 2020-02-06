@@ -11,3 +11,7 @@ To run the rosflight SIL simulation information with the full roscopter stack, c
 `$ source devel/setup.bash`
 
 `$ roslaunch roscopter copter_sil.launch`
+
+## Running in Hardware
+
+Start by going through the [ROSflight user guide](https://docs.rosflight.org/user-guide/overview/) and setup your own quadcopter system.
