@@ -29,3 +29,6 @@ Waypoints are set in reference to your initial LLA position (Latitude, Longitude
 
  
 ### Motion Capture Room Flight
+Open the the mocap_waypoint.launch file in the `roscopter/launch` folder.
+
+ <remap from="truth/pose" to="/vrpn_client_node/planck/pose"/> ---> topic in mocapmocap name_ned
