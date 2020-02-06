@@ -24,6 +24,7 @@ Create a YAML file for your flight system. See the [F450.yaml](https://github.co
 **Creating Waypoints**
 
 Waypoints are set in reference to your initial LLA position (Latitude, Longitude, Altitude). In other words, the waypoint origin is the initial LLA position of the copter in use. The dataset is configured in a 2D array, where each row defines a single waypoint as follows:
+
 `[North, East, Altitude, Heading]`
 
  
