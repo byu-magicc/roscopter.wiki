@@ -14,4 +14,9 @@ To run the rosflight SIL simulation information with the full roscopter stack, c
 
 ## Running in Hardware
 
-Start by going through the [ROSflight user guide](https://docs.rosflight.org/user-guide/overview/) and setup your own quadcopter system.
+Start by going through the [ROSflight user guide](https://docs.rosflight.org/user-guide/overview/) and setup your flight system.
+
+Create a YAML file for your flight system. See the [F450.yaml](https://github.com/byu-magicc/roscopter/blob/master/roscopter/params/F450.yaml) file as a reference. The YAM file is where you can adjust control gains, and create waypoints for your system. The F450.yaml file is adjusted for average sized quadcopters and is a good starting point for any system.
+
+
+### Motion Capture Room Flight
