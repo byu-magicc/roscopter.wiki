@@ -34,11 +34,14 @@ Specify which port the rosflight_io node should connect to by adding the line be
 
 `<param name="port" value="PATH_TO_PORT"/>` 
 
-The `PATH_TO_PORT` is the port that your flight controller is connected to on the companion computer. See example below.
+`PATH_TO_PORT` is the port that your flight controller is connected to on the companion computer. See example below.
 
 `<node name="rosflight_io" pkg="rosflight" type="rosflight_io" output="screen">`
+
     `<param name="udp" value="false"/>`
+
     `<param name="port" value="/dev/ttyACM0"/>`
+
  `</node>`
 
  <remap from="truth/pose" to="/vrpn_client_node/planck/pose"/> ---> topic in mocapmocap name_ned
