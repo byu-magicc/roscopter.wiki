@@ -30,9 +30,11 @@ Waypoints are set in reference to your initial LLA position (Latitude, Longitude
  
 ### Motion Capture Room Flight
 Open the the copter_mocap.launch file in the `roscopter/launch` folder.
-Specify which port the rosflight_io node should connect to by adding this line 
+Specify which port the rosflight_io node should connect to by adding the line below to the rosflight_io node block.
+
 `<param name="port" value="PATH_TO_PORT"/>` 
-to the rosflight_io node block. See example below.
+
+The `PATH_TO_PORT` is the port that your flight controller is connected to on the companion computer. See example below.
 
 `<node name="rosflight_io" pkg="rosflight" type="rosflight_io" output="screen">`
     `<param name="udp" value="false"/>`
