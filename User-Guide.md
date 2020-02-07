@@ -29,6 +29,11 @@ Waypoints are set in reference to your initial LLA position (Latitude, Longitude
 
  
 ### Motion Capture Room Flight
-Open the the mocap_waypoint.launch file in the `roscopter/launch` folder.
+Open the the copter_mocap.launch file in the `roscopter/launch` folder.
+Specify which port the rosflight_io node should connect to by adding this line `<param name="port" value="PATH_TO_PORT"/>` to the rosflight_io node block. See example below.
+`<node name="rosflight_io" pkg="rosflight" type="rosflight_io" output="screen">`
+    `<param name="udp" value="false"/>`
+    `<param name="port" value="/dev/ttyACM0"/>`
+ `</node>`
 
  <remap from="truth/pose" to="/vrpn_client_node/planck/pose"/> ---> topic in mocapmocap name_ned
