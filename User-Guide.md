@@ -30,7 +30,7 @@ To run the rosflight SIL simulation information with the full roscopter stack, c
 ## Setup
 Start by going through the [ROSflight user guide](https://docs.rosflight.org/user-guide/overview/) and setup your flight system. Make sure to enable an [ RC override switch](https://docs.rosflight.org/user-guide/rc-configuration/) on your transmitter by configuring the `RC_ATT_OVRD_CHN` and `RC_THR_OVRD_CHN` [parameters](https://docs.rosflight.org/user-guide/parameter-configuration/) in ROSflight.
 
-### Parameter Configuration
+## Parameter Configuration
 **YAML File**
 
 Create a YAML file for your flight system. The YAML file is where you can adjust control gains, and create waypoints. See the [F450.yaml](https://github.com/byu-magicc/roscopter/blob/master/roscopter/params/F450.yaml) file as a reference. This is a good starting point for most quadcopters. Make sure to save your YAML file in the `roscopter/params` folder
@@ -41,7 +41,7 @@ Waypoints are set in reference to your initial LLA position (Latitude, Longitude
 
 `[North, East, Altitude, Heading]`
  
-### Motion Capture Flight Setup
+## Motion Capture Flight Setup
 **Launch File**\
 Open the the copter_mocap.launch file in the `roscopter/launch` folder.
 Specify which port the rosflight_io node should connect to by adding the line below to the rosflight_io node block.
