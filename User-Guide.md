@@ -3,6 +3,14 @@ This page provides an overview of the basic operation of the ROScopter, and its 
 
 # Getting Started
 
+## Simplified Dynamics Model
+Clone this repo, the ROSflight_plugins repo, and the ROSflight repo into catkin_ws/src, you can run the Gazebo simulator with
+
+`$ catkin_make`\
+`$ source devel/setup.bash`\
+`$ roslaunch roscopter_sim multirotor.launch`\
+This simulation does not simulate the firmware and does not require a joystick. It has the same API as the SIL stack, and can be useful for developing high-level algorithms, however it makes some simplifying assumptions in the dynamics which reduces the fidelity of the simulation.
+
 ## Software In The Loop
 To run the rosflight SIL simulation information with the full roscopter stack, clone this repo, and the [ROSflight repo](https://github.com/rosflight/rosflight.git) into catkin_ws/src, then connect a joystick or transmitter and run
 
