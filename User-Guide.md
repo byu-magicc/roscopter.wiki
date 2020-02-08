@@ -4,7 +4,7 @@ This page provides an overview of the basic operation of the ROScopter, and its 
 # Getting Started
 
 ## Simplified Dynamics Model
-Clone this repo, the ROSflight_plugins repo, and the ROSflight repo into catkin_ws/src, you can run the Gazebo simulator with
+Clone this repo [(ROScopter)](https://github.com/byu-magicc/roscopter), the [ROSflight_plugins](https://github.com/byu-magicc/rosflight_plugins) repo, and the [ROSflight](https://github.com/rosflight/firmware/) repo into catkin_ws/src, you can run the Gazebo simulator with
 
 `$ catkin_make`\
 `$ source devel/setup.bash`\
