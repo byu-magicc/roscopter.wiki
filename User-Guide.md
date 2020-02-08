@@ -41,7 +41,7 @@ Waypoints are set in reference to your initial LLA position (Latitude, Longitude
 
 `[North, East, Altitude, Heading]`
  
-### Motion Capture Room Flight
+### Motion Capture Flight Setup
 **Launch File**\
 Open the the copter_mocap.launch file in the `roscopter/launch` folder.
 Specify which port the rosflight_io node should connect to by adding the line below to the rosflight_io node block.
