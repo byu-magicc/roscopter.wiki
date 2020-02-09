@@ -39,6 +39,8 @@ Waypoints are set in reference to your initial LLA position (Latitude, Longitude
 `[North, East, Altitude, Heading]`
  
 ## Motion Capture Flight Setup
+Begin by setting up your flight vehicle in the motion capture room. See the [Motion Capture Tutorial](https://magiccvs.byu.edu/wiki/#!sw_guides/mocap_room_tutorial.md) for instructions.
+
 **Launch File**\
 Open the the copter_mocap.launch file in the `roscopter/launch` folder.
 Specify which usb port the rosflight_io node should connect to by filling in changing the `PATH_TO_PORT` in the rosflight_io node block.
@@ -62,7 +64,11 @@ Open the [ekf.yaml](https://github.com/byu-magicc/roscopter/blob/master/roscopte
 `use_gnss: false`\
 `use_baro: false`
 
-
+**Build and Source**
+After going through the setup, build and source your changes.
 `$ catkin_make`\
 `$ source devel/setup.bash`
+
+**Running the Flight**
+Turn on the motion capture system and begin tracking your flight vehicle. Then ssh into the companion computer on your flight system and run
 `$ roslaunch roscopter copter_mocap.launch`\
