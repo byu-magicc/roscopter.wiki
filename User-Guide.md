@@ -39,7 +39,7 @@ Waypoints are set in reference to your initial LLA position (Latitude, Longitude
 `[North, East, Altitude, Heading]`
  
 ## Motion Capture Flight Setup
-Begin by setting up your flight vehicle in the motion capture room. See [motion capture tutorial](https://magiccvs.byu.edu/wiki/#!sw_guides/mocap_room_tutorial.md) on the MAGICC lab wiki page for instructions on how to configure an asset in the motion capture room.
+Begin by setting up your flight vehicle in the motion capture room. See [Motion Capture Tutorial](https://magiccvs.byu.edu/wiki/#!sw_guides/mocap_room_tutorial.md) on the MAGICC lab wiki page for instructions on how to configure an asset in the motion capture room.
 
 **Launch File**\
 Open the the copter_mocap.launch file in the `roscopter/launch` folder.
