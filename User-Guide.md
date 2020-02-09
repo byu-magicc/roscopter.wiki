@@ -10,7 +10,7 @@ Clone this repo [(ROScopter)](https://github.com/byu-magicc/roscopter), the [ROS
 
 You can run the Gazebo simulator with
 
-`$ roslaunch roscopter_sim multirotor.launch`\
+`$ roslaunch roscopter_sim multirotor.launch`
 
 This simulation does not simulate the firmware and does not require a joystick. It has the same API as the SIL stack, and can be useful for developing high-level algorithms, however it makes some simplifying assumptions in the dynamics which reduces the fidelity of the simulation.
 
@@ -53,7 +53,7 @@ Next, specify the YAML file rosparam should load corresponding to your flight ve
 
 Scroll down to the estimator node, then remap the pose subscription to the motion capture data asset being published. 
 
-`<remap from="pose" to="/MOTIONCAPTUREASSET_ned"/>`\
+`<remap from="pose" to="/MOTIONCAPTUREASSET_ned"/>`
 
 MOTIONCAPTUREASSET is be the name of the vehicle being tracked in the motion capture room. See [motion capture tutorial](https://magiccvs.byu.edu/wiki/#!sw_guides/mocap_room_tutorial.md) on the MAGICC lab wiki page for information on how to configure an asset in the motion capture room.
 
