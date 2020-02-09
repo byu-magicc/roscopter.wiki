@@ -65,7 +65,7 @@ Open the [ekf.yaml](https://github.com/byu-magicc/roscopter/blob/master/roscopte
 `use_baro: false`
 
 **Build and Source**\
-After going through the setup, build and source your changes.
+After going through the setup, build and source your changes.\
 `$ catkin_make`\
 `$ source devel/setup.bash`
 
