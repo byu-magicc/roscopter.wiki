@@ -44,22 +44,15 @@ Waypoints are set in reference to your initial LLA position (Latitude, Longitude
 ## Motion Capture Flight Setup
 **Launch File**\
 Open the the copter_mocap.launch file in the `roscopter/launch` folder.
-Specify which port the rosflight_io node should connect to by adding the line below to the rosflight_io node block.
+Specify which usb port the rosflight_io node should connect to by filling in changing the `PATH_TO_PORT` in the rosflight_io node block.
 
 `<param name="port" value="PATH_TO_PORT"/>` 
-
-`PATH_TO_PORT` is the port that your flight controller is connected to on the companion computer. See example below.
-
-`<node name="rosflight_io" pkg="rosflight" type="rosflight_io" output="screen">`\
-`<param name="udp" value="false"/>`\
-`<param name="port" value="/dev/ttyACM0"/>`\
- `</node>`
 
 Next, specify the YAML file rosparam should load corresponding to your flight vehicle. \
 
 `<rosparam command="load" file="$(find roscopter)/params/F450.yaml"/>`
 
-Next, remap the pose subscription to the motion capture data asset being published. \
+Next, Scroll down to the estimator node, then remap the pose subscription to the motion capture data asset being published. \
 
 `<remap from="pose" to="/MOTIONCAPTUREASSET_ned"/>`\
 
