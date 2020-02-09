@@ -25,7 +25,7 @@ To run the rosflight SIL simulation information with the full roscopter stack, c
 
 # Hardware
 ## Setup
-Start by going through the [ROSflight user guide](https://docs.rosflight.org/user-guide/overview/) and setup your flight system. Make sure to enable an [ RC override switch](https://docs.rosflight.org/user-guide/rc-configuration/) on your transmitter by configuring the `RC_ATT_OVRD_CHN` and `RC_THR_OVRD_CHN` [parameters](https://docs.rosflight.org/user-guide/parameter-configuration/) in ROSflight. Make sure to run the 
+Start by going through the [ROSflight user guide](https://docs.rosflight.org/user-guide/overview/) and setup your flight system. Make sure to enable an [ RC override switch](https://docs.rosflight.org/user-guide/rc-configuration/) on your transmitter by configuring the `RC_ATT_OVRD_CHN` and `RC_THR_OVRD_CHN` [parameters](https://docs.rosflight.org/user-guide/parameter-configuration/) in ROSflight. Run through the [pre-flight checklist](https://docs.rosflight.org/user-guide/preflight-checks/) before each flight.
 
 ## Parameter Configuration
 **YAML File**
