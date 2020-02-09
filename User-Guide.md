@@ -1,7 +1,4 @@
-# Overview
-This page provides an overview of the basic operation of the ROScopter, and its initial setup
-
-## Getting Started
+# Getting Started
 
 Clone this repo [(ROScopter)](https://github.com/byu-magicc/roscopter), the [ROSflight_plugins](https://github.com/byu-magicc/rosflight_plugins) repo, and the [ROSflight](https://github.com/rosflight/firmware/) repo into catkin_ws/src. Build and source the catkin workspace.\
 `$ catkin_make`\
@@ -28,7 +25,7 @@ To run the rosflight SIL simulation information with the full roscopter stack, c
 
 # Hardware
 ## Setup
-Start by going through the [ROSflight user guide](https://docs.rosflight.org/user-guide/overview/) and setup your flight system. Make sure to enable an [ RC override switch](https://docs.rosflight.org/user-guide/rc-configuration/) on your transmitter by configuring the `RC_ATT_OVRD_CHN` and `RC_THR_OVRD_CHN` [parameters](https://docs.rosflight.org/user-guide/parameter-configuration/) in ROSflight.
+Start by going through the [ROSflight user guide](https://docs.rosflight.org/user-guide/overview/) and setup your flight system. Make sure to enable an [ RC override switch](https://docs.rosflight.org/user-guide/rc-configuration/) on your transmitter by configuring the `RC_ATT_OVRD_CHN` and `RC_THR_OVRD_CHN` [parameters](https://docs.rosflight.org/user-guide/parameter-configuration/) in ROSflight. Make sure to run the 
 
 ## Parameter Configuration
 **YAML File**
@@ -64,3 +61,8 @@ Open the [ekf.yaml](https://github.com/byu-magicc/roscopter/blob/master/roscopte
 `use_mocap: true`\
 `use_gnss: false`\
 `use_baro: false`
+
+
+`$ catkin_make`\
+`$ source devel/setup.bash`
+`$ roslaunch roscopter copter_mocap.launch`\
