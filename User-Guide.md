@@ -51,7 +51,7 @@ Next, specify the YAML file rosparam should load corresponding to your flight ve
 
 `<rosparam command="load" file="$(find roscopter)/params/F450.yaml"/>`
 
-Next, Scroll down to the estimator node, then remap the pose subscription to the motion capture data asset being published. \
+Scroll down to the estimator node, then remap the pose subscription to the motion capture data asset being published. \
 
 `<remap from="pose" to="/MOTIONCAPTUREASSET_ned"/>`\
 
