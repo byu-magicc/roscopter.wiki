@@ -69,6 +69,6 @@ After going through the setup, build and source your changes.
 `$ catkin_make`\
 `$ source devel/setup.bash`
 
-**Running the Flight**
+**Launch the System**\
 Turn on the motion capture system and begin tracking your flight vehicle. Then ssh into the companion computer on your flight system and run
-`$ roslaunch roscopter copter_mocap.launch`\
+`$ roslaunch roscopter copter_mocap.launch`
