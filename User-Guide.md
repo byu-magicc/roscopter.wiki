@@ -43,9 +43,9 @@ Begin by setting up your flight vehicle in the motion capture room. See the [Mot
 
 **Launch File**\
 Open the the copter_mocap.launch file in the `roscopter/launch` folder.
-Specify which usb port the rosflight_io node should connect to by filling in changing the `PATH_TO_PORT` in the rosflight_io node block.
+Specify which usb port the rosflight_io node should connect to by changing the `PATH_TO_PORT` in the rosflight_io node block to the appropriate path. Example:
 
-`<param name="port" value="PATH_TO_PORT"/>` 
+`<param name="port" value="/dev/ttyACM0/"/>` 
 
 Next, specify the YAML file rosparam should load corresponding to your flight vehicle. \
 
