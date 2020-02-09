@@ -64,11 +64,11 @@ Open the [ekf.yaml](https://github.com/byu-magicc/roscopter/blob/master/roscopte
 `use_gnss: false`\
 `use_baro: false`
 
-**Build and Source**
+**Build and Source**\
 After going through the setup, build and source your changes.
 `$ catkin_make`\
 `$ source devel/setup.bash`
 
 **Launch the System**\
-Turn on the motion capture system and begin tracking your flight vehicle. Then ssh into the companion computer on your flight system and run
+Turn on the motion capture system and begin tracking your flight vehicle. Then ssh into the companion computer on your flight system and run\
 `$ roslaunch roscopter copter_mocap.launch`
