@@ -45,15 +45,21 @@ Begin by setting up your flight vehicle in the motion capture room. See [Motion 
 Open the the copter_mocap.launch file in the `roscopter/launch` folder.
 Specify which usb port the rosflight_io node should connect to by changing the `PATH_TO_PORT` in the rosflight_io node block to the appropriate path. Example:
 
+`<param name="port" value="PATH_TO_PORT"/>`\
+Example:\
 `<param name="port" value="/dev/ttyACM0/"/>` 
 
 Next, specify the YAML file rosparam should load corresponding to your flight vehicle. 
 
+`<rosparam command="load" file="$(find roscopter)/params/FLIGHT_VEHICLE.yaml"/>`\
+Example:\
 `<rosparam command="load" file="$(find roscopter)/params/F450.yaml"/>`
 
 Scroll down to the estimator node, then remap the pose subscription to the motion capture data asset being published. 
 
-`<remap from="pose" to="/MOTIONCAPTUREASSET_ned"/>`
+`<remap from="pose" to="/MOTIONCAPTUREASSET_ned"/>`\
+Example:\
+`<remap from="pose" to="/groot_ned"/>`
 
 MOTIONCAPTUREASSET is be the name of the vehicle being tracked in the motion capture room.
 
