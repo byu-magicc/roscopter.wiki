@@ -56,10 +56,13 @@ Specify which port the rosflight_io node should connect to by adding the line be
  `</node>`
 
 Next, specify the YAML file rosparam should load corresponding to your flight vehicle. \
-<rosparam command="load" file="$(find roscopter)/params/F450.yaml"/>
 
-Next, remap the pose subscription to the motion capture data asset being published.\ 
-`<remap from="pose" to="/MOTIONCAPTUREASSET_ned"/>`
+`<rosparam command="load" file="$(find roscopter)/params/F450.yaml"/>`
+
+Next, remap the pose subscription to the motion capture data asset being published. \
+
+`<remap from="pose" to="/MOTIONCAPTUREASSET_ned"/>`\
+
 MOTIONCAPTUREASSET is be the name of the vehicle being tracked in the motion capture room. See [motion capture tutorial](https://magiccvs.byu.edu/wiki/#!sw_guides/mocap_room_tutorial.md) on the MAGICC lab wiki page for information on how to configure an asset in the motion capture room.
 
 **EKF Parameters**\
