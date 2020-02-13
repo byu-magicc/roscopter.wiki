@@ -78,6 +78,6 @@ Open the [ekf.yaml](https://github.com/byu-magicc/roscopter/blob/master/roscopte
 Turn on the motion capture system and begin tracking your flight vehicle. Then ssh into the companion computer on your flight system and run\
 `$ roslaunch roscopter copter_mocap.launch`
 
-Calibrate the IMU\
+Calibrate the IMU
 
 `$ rosservice call /calibrate_imu`
