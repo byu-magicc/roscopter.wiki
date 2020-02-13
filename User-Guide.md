@@ -23,6 +23,9 @@ To run the rosflight SIL simulation information with the full roscopter stack, c
 
 `$ roslaunch roscopter copter_sil.launch`
 
+In a new terminal, callibrate the IMU\
+'$rosservice call /calibrate_imu'
+
 # Hardware
 ## Setup
 Start by going through the [ROSflight user guide](https://docs.rosflight.org/user-guide/overview/) and setup your flight system. Make sure to enable an [ RC override switch](https://docs.rosflight.org/user-guide/rc-configuration/) on your transmitter by configuring the `RC_ATT_OVRD_CHN` and `RC_THR_OVRD_CHN` [parameters](https://docs.rosflight.org/user-guide/parameter-configuration/) in ROSflight. Run through the [pre-flight checklist](https://docs.rosflight.org/user-guide/preflight-checks/) before each flight.
@@ -73,3 +76,6 @@ Open the [ekf.yaml](https://github.com/byu-magicc/roscopter/blob/master/roscopte
 **Launch the System**\
 Turn on the motion capture system and begin tracking your flight vehicle. Then ssh into the companion computer on your flight system and run\
 `$ roslaunch roscopter copter_mocap.launch`
+
+Calibrate the IMU\
+'$rosservice call /calibrate_imu'
