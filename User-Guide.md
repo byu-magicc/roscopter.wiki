@@ -24,7 +24,7 @@ To run the rosflight SIL simulation information with the full roscopter stack, c
 `$ roslaunch roscopter copter_sil.launch`
 
 In a new terminal, callibrate the IMU\
-'$rosservice call /calibrate_imu'
+`$ rosservice call /calibrate_imu`
 
 # Hardware
 ## Setup
@@ -78,4 +78,4 @@ Turn on the motion capture system and begin tracking your flight vehicle. Then s
 `$ roslaunch roscopter copter_mocap.launch`
 
 Calibrate the IMU\
-'$rosservice call /calibrate_imu'
+`$ rosservice call /calibrate_imu`
