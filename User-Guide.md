@@ -86,4 +86,4 @@ Calibrate the IMU
 
 Arm your flight controller and turn off the the RC override switch controlling the`RC_ATT_OVRD_CHN` and `RC_THR_OVRD_CHN` parameters. The RC attitude command will only override the autopilot's attitude command if the roll, pitch, or yaw sticks are deviated from their center position. The RC throttle will only override if the commanded throttle is less than the autopilot command. See [RC safety pilot](https://docs.rosflight.org/user-guide/overview/) for more details.
 
-Start flying your vehicle in RC control and when ready let go of your attitude commands and turn the throttle all the way up to switch to full autopilot. Be wary and lower the throttle if your flight system approaches any dangerous situations.
+Start flying your vehicle in RC control and when ready let go of any attitude stick deviations, and turn the throttle all the way up. Your vehicle should switch to full autopilot. Be wary and lower the throttle if your flight system approaches any dangerous situations.
