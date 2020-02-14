@@ -1,0 +1,13 @@
+# ROSflight Setup
+Start by going through the [ROSflight user guide](https://docs.rosflight.org/user-guide/overview/) and setup your flight system. Make sure to enable an [ RC override switch](https://docs.rosflight.org/user-guide/rc-configuration/) on your transmitter by configuring the `RC_ATT_OVRD_CHN` and `RC_THR_OVRD_CHN` [parameters](https://docs.rosflight.org/user-guide/parameter-configuration/) in ROSflight.
+
+## Parameter Configuration
+**YAML File**
+
+Create a YAML file for your flight system. The YAML file is where you can adjust control gains, and create waypoints. See the [F450.yaml](https://github.com/byu-magicc/roscopter/blob/master/roscopter/params/F450.yaml) file as a reference. This is a good starting point for most quadcopters. Make sure to save your YAML file in the `roscopter/params` folder
+
+**Creating Waypoints**
+
+Waypoints are set in reference to your initial LLA position (Latitude, Longitude, Altitude). In other words, the waypoint origin is the initial LLA position of the copter in use. The dataset is configured in a 2D array, where each row defines a single waypoint as follows:
+
+`[North, East, Altitude, Heading]`
