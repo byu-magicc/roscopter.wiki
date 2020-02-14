@@ -29,7 +29,7 @@ In a new terminal, callibrate the IMU
 
 # Hardware
 ## Setup
-Start by going through the [ROSflight user guide](https://docs.rosflight.org/user-guide/overview/) and setup your flight system. Make sure to enable an [ RC override switch](https://docs.rosflight.org/user-guide/rc-configuration/) on your transmitter by configuring the `RC_ATT_OVRD_CHN` and `RC_THR_OVRD_CHN` [parameters](https://docs.rosflight.org/user-guide/parameter-configuration/) in ROSflight. Run through the [pre-flight checklist](https://docs.rosflight.org/user-guide/preflight-checks/) before each flight.
+Start by going through the [ROSflight user guide](https://docs.rosflight.org/user-guide/overview/) and setup your flight system. Make sure to enable an [ RC override switch](https://docs.rosflight.org/user-guide/rc-configuration/) on your transmitter by configuring the `RC_ATT_OVRD_CHN` and `RC_THR_OVRD_CHN` [parameters](https://docs.rosflight.org/user-guide/parameter-configuration/) in ROSflight.
 
 ## Parameter Configuration
 **YAML File**
@@ -75,6 +75,8 @@ Open the [ekf.yaml](https://github.com/byu-magicc/roscopter/blob/master/roscopte
 `use_baro: false`
 
 **Launch the System**\
+Before launching the system, run through the [ROSflight pre-flight checklist](https://docs.rosflight.org/user-guide/preflight-checks/).
+
 Turn on the motion capture system and begin tracking your flight vehicle. Then ssh into the companion computer on your flight system and run\
 `$ roslaunch roscopter copter_mocap.launch`
 
