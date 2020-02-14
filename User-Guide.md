@@ -75,7 +75,7 @@ Open the [ekf.yaml](https://github.com/byu-magicc/roscopter/blob/master/roscopte
 `use_baro: false`
 
 **Launch the System**\
-Before launching the system, run through the [ROSflight pre-flight checklist](https://docs.rosflight.org/user-guide/preflight-checks/).
+Before launching, run through the [ROSflight pre-flight checklist](https://docs.rosflight.org/user-guide/preflight-checks/).
 
 Turn on the motion capture system and begin tracking your flight vehicle. Then ssh into the companion computer on your flight system and run\
 `$ roslaunch roscopter copter_mocap.launch`
