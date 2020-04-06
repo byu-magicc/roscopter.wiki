@@ -1,0 +1,1 @@
+This section lists commands to check flight status of the multirotor
