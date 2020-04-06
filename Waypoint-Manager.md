@@ -1,0 +1,1 @@
+This page explains how to use the waypoint manager
