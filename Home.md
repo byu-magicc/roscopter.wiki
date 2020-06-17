@@ -2,3 +2,5 @@
 
 This repository contains the ROS packages associated with flying a multirotor on the ROSflight autopilot stack. The roscopter ROS package contains a high-level multirotor autopilot while the roscopter_sim package is used for simulation.
 
+[[https://github.com/byu-magicc/roscopter/blob/master/wiki_resources/roscopterArchitecture.pdf]]
+
