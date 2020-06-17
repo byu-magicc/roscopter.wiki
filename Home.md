@@ -6,6 +6,6 @@ This repository contains the ROS packages associated with flying a multirotor on
 
 [[https://github.com/byu-magicc/roscopter/blob/master/wiki_resources/roscopter_architecture.png]]
 
-## Input Control Modes
+## Control Modes
 
 [[https://github.com/byu-magicc/roscopter/blob/master/wiki_resources/ROScopter_control_modes.png]]
